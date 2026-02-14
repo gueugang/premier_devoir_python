@@ -1,0 +1,16 @@
+{"name": "loic", "prenom":"lo", "age": 22}
+{"name": "ngoune", "prenom":"lo", "age": 22}
+{"name": "ngouneloic", "prenom":"lo", "age": 22}
+{"name": "loic", "prenom":"lo", "age": 22}
+
+{"name": ${nom, "prenom": preno, "age": ag}
+
+{"name": ${nom, "prenom": preno, "age": ag}
+
+{"name": ${nom, "prenom": preno, "age": ag}
+
+{"name": ${nom, "prenom": preno, "age": ag}
+
+{"name": ${nom, "prenom": preno, "age": ag}
+
+{"name": ${nom, "prenom": preno, "age": ag}
